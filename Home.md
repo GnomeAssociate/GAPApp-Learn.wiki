@@ -1,3 +1,3 @@
-# Welcome to the DubLearn wiki! 
+# Welcome to the Learn wiki! 
 
 ***
